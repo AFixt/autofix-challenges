@@ -84,7 +84,7 @@ function remediateRadioGroup(widget) {
       const idx = circs.indexOf(current);
       if (idx === -1) return;
 
-      let next = idx;
+      let next;
 
       if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
         e.preventDefault();
