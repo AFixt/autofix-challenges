@@ -96,7 +96,7 @@ function remediateSplitter(widget) {
 
     onKeyDown(divider, `splitter-keys-${ci}`, (e) => {
       let current = getSplitterValue(divider, container);
-      let newValue = current;
+      let newValue;
 
       switch (e.key) {
         case 'ArrowLeft':

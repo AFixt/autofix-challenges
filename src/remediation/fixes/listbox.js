@@ -80,7 +80,7 @@ function remediateListbox(widget) {
       const current = document.activeElement;
       const idx = opts.indexOf(current);
 
-      let next = idx;
+      let next;
 
       switch (e.key) {
         case 'ArrowDown':
