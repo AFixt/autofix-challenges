@@ -91,7 +91,7 @@ function remediateToolbar(widget) {
     const idx = btns.indexOf(current);
     if (idx === -1) return;
 
-    let next = idx;
+    let next;
 
     switch (e.key) {
       case 'ArrowRight':
